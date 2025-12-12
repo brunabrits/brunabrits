@@ -65,6 +65,7 @@
     <p>  - PI: Projeto Integrador;</p>
     <p>  - AT: Atividade.</p>
     <p>📌<b>Cursos, Oficinas, Imersões e outros:</b> Estão padronizados com o nome do repositório em PascalCase e o hifen "-" ao final do nome definido. </p>
+    <p>📌<b>Para competições, tera o nome da competição-YYYY (ex:Interfatecs-2025). </p>
     <p>📌 <b>Projetos Pessoais:</b> Vão ser padronizados com ".byb" ao final do nome do repositorio.</p>
     <p>📍 <b>Commits: </b> Na maioria dos respositórios foram aplicados </p>
      - <a href="https://git-cct.vercel.app/"> Git CCT</a> 
