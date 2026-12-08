@@ -9,9 +9,9 @@
   <div>
   <samp>
    <br>
-<p>🎓 Estudo Desenvolvimento de Software Multiplataforma  na <a href="https://fatecdiadema.com.br/">Fatec Diadema </p>
-<p> 👾 Passo meu tempo solucionando exercicios no <a href="https://www.beecrowd.com.br/judge/pt/profile/884431"> Beecrowd </p>
-<p> 🍝 Atualmente estou produzindo no repositório <a href="https://github.com/brunabrits/MesaCompartilhada_PI"> Mesa Compartilhada</p>
+<p> 🧡 Trabalho no maior banco da América Latina.. no <a href="https://www.itau.com.br"> Itaú/p>
+<p>🎓 Sou formada em Desenvolvimento de Software Multi. na <a href="https://fatecdiadema.com.br/">Fatec Diadema </p>
+<p> 👾 Continuo sendo a primeira do ranking da minha faculdade no <a href="https://judge.beecrowd.com/pt/users/university/fatec-diadema"> Beecrowd </p>
    <br>
      </samp>
   </div>    
@@ -37,22 +37,6 @@
 </details>
 
 
-<details> 
-  <summary>🧮analytics</summary>
-  <div>
-  <samp>
-    
-   <p align="center">
-    <a href="https://github.com/brunabrits">
-   <img width="49.5%" src="https://github-readme-streak-stats.herokuapp.com/?user=brunabrits&theme=gruvbox&hide_border=true&theme=dark" />
-   <br>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=brunabrits&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brunabrits&layout=compact&langs_count=7&theme=dark"/>
-</p>
-     <br>
-     </samp>
-  </div>    
-</details>
 
 <details> 
   <summary> 🗂 repositories </summary>
@@ -91,12 +75,6 @@
   </samp>
 </div>
 </details>
-
-<div align="center">
-  <h3><b>📍 Profile Visitor Count</b></h3>
-
-<p align="center">
-  <img src="https://profile-counter.glitch.me/brunabrits/count.svg" alt="Ilustração do número de visitantes no perfil"/>
 
 ![Snake animation](https://github.com/brunabrits/brunabrits/blob/output/github-contribution-grid-snake.svg)
 
