@@ -9,7 +9,7 @@
   <div>
   <samp>
    <br>
-<p> 🧡 Trabalho no maior banco da América Latina.. no <a href="https://www.itau.com.br"> Itaú/p>
+<p> 🧡 Trabalho no maior banco da América Latina.. no <a href="https://www.itau.com.br"> Itaú </p>
 <p>🎓 Sou formada em Desenvolvimento de Software Multi. na <a href="https://fatecdiadema.com.br/">Fatec Diadema </p>
 <p> 👾 Continuo sendo a primeira do ranking da minha faculdade no <a href="https://judge.beecrowd.com/pt/users/university/fatec-diadema"> Beecrowd </p>
    <br>
